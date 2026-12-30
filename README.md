@@ -136,9 +136,8 @@ If you use or adapt the code or analytical framework provided in this repository
 
 ```bibtex
 @article{mun_syntactic_attention,
-    author  = {Mun, Seongmin and Oh, Dong-Suk and Shin, Gyu-Ho},
-    title   = {Probing Syntactic Attention across Divergent Typologies:
-               A Comparative Study of English and Korean Causal LLMs},
+    author  = {[Authors]},
+    title   = {[Title]},
     journal = {[Journal Name]},
     year    = {[Year]},
     doi     = {[DOI]}
@@ -149,7 +148,7 @@ If you use or adapt the code or analytical framework provided in this repository
 
 > The computational analysis in this study uses the syntactic
 > attention probing framework and associated source code
-> developed by Mun et al. ([Year]).
+> developed by [Author] et al. ([Year]).
 
 The publication details and repository DOI will be updated upon publication and archival.
 
