@@ -1,0 +1,6 @@
+﻿source_file	newdoc_id	sent_id	newpar_id	sentence_text	sentence_text_ud	id	form	lemma	upos	xpos	feats	head	deprel	deps	misc	head_form	is_forward_dep
+ko_gsd-ud-dev.conllu		dev-s1		제일 가까운 스타벅스가 어디 있지	제일 가까운 스타벅스가 어디 있지	1	제일	제일	ADV	NNG	_	2	advmod	_	Translit=.je.il|LTranslit=.je.il	가까운	1
+ko_gsd-ud-dev.conllu		dev-s1		제일 가까운 스타벅스가 어디 있지	제일 가까운 스타벅스가 어디 있지	2	가까운	가깝+ㄴ	ADJ	VA+ETM	_	3	amod	_	Translit=.ga.gga.un|LTranslit=.ga.ggab+ㄴ	스타벅스가	1
+ko_gsd-ud-dev.conllu		dev-s1		제일 가까운 스타벅스가 어디 있지	제일 가까운 스타벅스가 어디 있지	3	스타벅스가	스타벅스+가	NOUN	NNG+JKS	_	5	nsubj	_	Translit=.seu.ta.beog.seu.ga|LTranslit=.seu.ta.beog.seu+.ga	있지	1
+ko_gsd-ud-dev.conllu		dev-s1		제일 가까운 스타벅스가 어디 있지	제일 가까운 스타벅스가 어디 있지	4	어디	어디	ADV	NP	_	5	advmod	_	Translit=.eo.di|LTranslit=.eo.di	있지	1
+ko_gsd-ud-dev.conllu		dev-s1		제일 가까운 스타벅스가 어디 있지	제일 가까운 스타벅스가 어디 있지	5	있지	있+지	ADJ	VV+EC	_	0	root	_	Translit=.iss.ji|LTranslit=.iss+.ji		0
